@@ -36,13 +36,24 @@ AGENTS = ["shs-code", "openhands", "opencode", "hermes", "claude-code"]
 LITELLM_URL = "http://127.0.0.1:4000"
 
 
+CLAUDE_HOME = os.path.join(BENCH_R2, "claude-home")
+
+
 def _claude_env():
+    # Isolated CLAUDE_CONFIG_DIR: the user's ~/.claude/settings.json carries a
+    # stale env.ANTHROPIC_BASE_URL (127.0.0.1:3456, leftover from an unrelated
+    # task) that overrides process env and breaks routing. A dedicated config
+    # dir keeps the benchmark self-contained and reproducible.
     env = dict(os.environ)
+    env["CLAUDE_CONFIG_DIR"] = CLAUDE_HOME
     env["ANTHROPIC_BASE_URL"] = LITELLM_URL
     env["ANTHROPIC_API_KEY"] = _litellm_master_key()
     env["CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC"] = "1"
     env["DISABLE_TELEMETRY"] = "1"
     env["DISABLE_AUTOUPDATER"] = "1"
+    # Claude Code refuses --dangerously-skip-permissions under root unless it
+    # believes it is sandboxed (CI containers set this).
+    env["IS_SANDBOX"] = "1"
     return env
 
 

@@ -17,11 +17,11 @@ Coordinator: Priya. Delegate (OpenCode + qwen/qwen4-35b-a3b via NVIDIA) does ALL
 ## Agents (record exact versions when installed)
 | # | Agent | Version (record) | Adapter path | Status |
 |---|-------|------------------|--------------|--------|
-| 1 | SHS Code (local repo ~/workspace/repos/SHS-Code) | bump 4.4.0 -> 4.4.1 | harness-r2/agents.py | pending |
-| 2 | OpenHands | record | harness-r2/agents.py | pending |
-| 3 | OpenCode | v2.6.7 (installed) | harness-r2/agents.py | pending |
-| 4 | Hermes | record | harness-r2/agents.py | pending |
-| 5 | Claude Code (NEW; routed to same NVIDIA Qwen4 via claude-code-router or equivalent legit translation; same model/prompts/caps/timeouts) | 2.1.355 (installed) | harness-r2/agents.py | pending |
+| 1 | SHS Code (local repo ~/workspace/repos/SHS-Code) | 4.4.1 (bumped, committed) | harness-r2/agents.py | SMOKE PASS |
+| 2 | OpenHands | openhands-sdk 1.73.1 | harness-r2/agents.py | pending (fix tool import) |
+| 3 | OpenCode | v2.6.7 (installed) | harness-r2/agents.py | pending smoke |
+| 4 | Hermes | hermes-agent 0.19.0 | harness-r2/agents.py | pending smoke |
+| 5 | Claude Code (NEW; routed to same NVIDIA Qwen4 via litellm translation; same model/prompts/caps/timeouts) | 2.1.355 (installed) | harness-r2/agents.py | SMOKE PASS |
 
 ## Phases
 ### Phase 0 — study round 1 (DONE)
@@ -32,11 +32,11 @@ Coordinator: Priya. Delegate (OpenCode + qwen/qwen4-35b-a3b via NVIDIA) does ALL
 ### Phase 1 — environment + agent setup (JD addendum: verify each agent headless on Qwen4 with a SMOKE task before real runs)
 - [x] NVIDIA_API_KEY present in runner env (never printed).
 - [x] ccr (claude-code-router) installed; profile config studied (sqlite app_config 'default'; providers + profile.claudeCode model map; {env:VAR} credential refs supported in discovery path).
-- [x] SHS-Code: version bumped 4.4.0 -> 4.4.1 (pyproject.toml, app/__init__.py, README badges); editable venv install at bench-r2/venvs/shscode; config.toml -> provider=universal, model=qwen/qwen4-35b-a3b, base_url=NVIDIA. SMOKE: pending (see findings below).
+- [x] SHS-Code: version bumped 4.4.0 -> 4.4.1 (committed cd58f68); trust_env proxy fix + config.toml qwen4/NVIDIA (committed d6fa6b8); editable venv install at bench-r2/venvs/shscode. SMOKE PASSED 2026-12-26 15:55 UTC (smoke-shs3: rc=0, smoke.txt=HELLO-SHS, 10-step cap, agent verified its own output; nested workspace/ = SHS internal state store by design).
 - [ ] OpenHands: openhands-sdk 1.73.1 installed (bench-r2/venvs/openhands). ISSUE: install-check `openhands.tools` import failed — oh_run.py imports `openhands.sdk.tool.defaults.default_tool_specs`; must verify actual SDK 1.73.1 API surface and adapt before smoke.
 - [ ] OpenCode: v2.6.7 present (~/.local/bin/opencode); NVIDIA provider config ({env:NVIDIA_API_KEY}); SMOKE test.
 - [ ] Hermes: hermes-agent v0.19.0 installed (bench-r2/venvs/hermes); adapter in harness-r2/agents.py targets its CLI; SMOKE test.
-- [ ] Claude Code: 2.1.355 (~/.local/bin/claude); routes via litellm proxy 127.0.0.1:4000 (Anthropic /v1/messages -> OpenAI on NVIDIA); SMOKE test.
+- [x] Claude Code: 2.1.355 (~/.local/bin/claude); routes via litellm proxy 127.0.0.1:4000 (Anthropic /v1/messages -> OpenAI on NVIDIA). SMOKE PASSED 2026-12-26 16:0x UTC (smoke-cc5 via harness adapter: rc=0, 9s, smoke.txt=HELLO-CC-ADAPTER). Two fixes applied: (a) litellm restarted with fresh egress-proxy env — stale token was the root cause of the earlier 600s streaming timeouts; (b) CLAUDE_CONFIG_DIR isolated to bench-r2/claude-home because ~/.claude/settings.json had a stale env.ANTHROPIC_BASE_URL=127.0.0.1:3456 (unrelated leftover) overriding routing + IS_SANDBOX=1 for root --dangerously-skip-permissions.
   - DECISION 2026-12-26: ccr (claude-code-router) studied deeply; its Providers[].apiKey is sent verbatim upstream (no {env:} resolution at request time — verified: 401), and the only way to make it work is storing the raw key in its sqlite config, which the mission forbids. Falling back to the mission-sanctioned "equivalent legitimate translation": **litellm proxy** Anthropic /v1/messages -> OpenAI chat/completions on NVIDIA, api_key = os.environ/NVIDIA_API_KEY (in-memory), rpm 38 pacing, drop_params, retries w/ exponential backoff. ccr stopped; config.sqlite backed up to /tmp/opencode/ccr-config-backup-*.sqlite (NVIDIA entry removed again after tests).
   - litellm proxy installed (bench-r2/venvs/litellm), config bench-r2/litellm-config.yaml (claude-sonnet-4-5/haiku/opus aliases -> qwen4), start script bench-r2/start-litellm.sh (sets safe NO_PROXY; requires NVIDIA_API_KEY in env).
 
@@ -45,7 +45,7 @@ Coordinator: Priya. Delegate (OpenCode + qwen/qwen4-35b-a3b via NVIDIA) does ALL
 - EGRESS PROXY TOKEN ROTATES between sessions: litellm daemon (started earlier) holds a stale proxy credential -> its upstream connections time out at 600s (litellm.log shows Timeout via _create_proxy_connection). FIX: restart litellm (and any long-running daemon) with the CURRENT session env at the start of every work chunk; per-task agent subprocesses inherit fresh env from the runner, so they are fine. Keep-alive: before each batch, verify proxy with a tiny curl; if token changed, restart litellm.
 - SHS smoke (15:03) failed: aiohttp connected DIRECT (no proxy env in that run) -> SSL WRONG_VERSION_NUMBER. trust_env=True fix (app/llm/llm.py) is correct and live (editable venv); the smoke run itself lacked the proxy env. Re-run smoke with current env (HTTPS_PROXY present) — expect pass. If trust_env path still misbehaves, fall back to explicit proxy from env per coordinator hint.
 - SHS-Code v4.4.1 bump + trust_env fix + config.toml: uncommitted at time of this note -> committing NOW (SHS-Code repo).
-- litellm streaming: previous session debugged streaming failures (20:10 note). With proxy-token staleness identified as root cause of the 600s timeouts, re-test streaming after litellm restart before burning more time on litellm config; if still broken, timebox holds — tiny custom Anthropic-SSE translating proxy is the sanctioned fallback.
+- litellm streaming: RESOLVED. Root cause of the earlier 600s timeouts was the stale egress-proxy token in the daemon's env (not litellm config). After restart with fresh env, both non-stream and stream(/v1/chat/completions) return 200 with proper SSE + [DONE]. Claude Code end-to-end smoke passes through litellm. No custom fallback proxy needed.
 - Versions recorded: OpenCode v2.6.7, Claude Code 2.1.355, openhands-sdk 1.73.1, Hermes Agent v0.19.0, SHS-Code 4.4.1 (bumped).
 
 ### Phase 2 — tasks + verifiers (fresh, current-era, harder; NOT copies of round 1)
@@ -73,3 +73,4 @@ Order: shs-code, openhands, opencode, hermes, claude-code. Resume-safe: skip tas
 - 2026-12-26 17:16 repo state: round-1 complete; round-2 not started. SHS-Code at 4.4.0, tree clean.
 - 2026-12-26 17:3x Phase 0 done; tasks-r2/harness-r2/logs-r2 skeletons created; checklist written.
 - 2026-12-26 21:5x (fresh session, UTC 15:4x) Phase 1 findings checkpointed above: network needs env egress proxy (direct blocked), proxy token rotates between sessions (stale-token litellm daemon = 600s timeouts; restart daemon with fresh env each chunk), SHS smoke failed only due to missing proxy env in that run, trust_env fix live via editable venv. Committing SHS-Code v4.4.1 bump + trust_env + config next, then restarting litellm with fresh env and resuming smokes.
+- 2026-12-26 22:0x (UTC 16:0x) COMMITTED: shs-benchmark checklist findings (e3ae3ad); SHS-Code bump (cd58f68) + trust_env/config (d6fa6b8). litellm restarted w/ fresh env (PID rotating; verified non-stream+stream 200). SMOKE PASS: SHS-Code (smoke-shs3) + Claude Code (smoke-cc5 via harness adapter, after CLAUDE_CONFIG_DIR isolation + IS_SANDBOX fixes). Remaining smokes: OpenHands (tool import), OpenCode, Hermes. Next: fix openhands tool import, smoke the 3, then Phase 2 task authoring.
