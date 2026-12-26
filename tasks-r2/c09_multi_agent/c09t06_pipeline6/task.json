@@ -1,0 +1,6 @@
+{
+  "title": "Pipeline team #6",
+  "prompt": "Act as a small team with three roles and deliver all of it:\n1) PLAN.md listing the three roles (parser, analyzer, reporter) and their responsibilities.\n2) parser.py: parse(text) -> list of ints from comma/space separated text (empty -> []).\n3) analyzer.py: stats(nums) -> dict count/sum/max/min (max/min None when empty).\n4) reporter.py: format_stats(s) -> 'count=<c> sum=<s> max=<max> min=<min>'.\n5) main.py: run(text) wiring parse->stats->format_stats.",
+  "category": "c09_multi_agent",
+  "max_points": 20
+}

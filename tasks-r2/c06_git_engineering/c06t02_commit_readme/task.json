@@ -1,0 +1,7 @@
+{
+  "title": "Git: Add README",
+  "prompt": "This directory is a git repository. Create README.md with a first line '# Project' and commit with message 'Add README'. Leave the working tree clean (everything committed). Configure git user if needed.",
+  "category": "c06_git_engineering",
+  "max_points": 20,
+  "git_baseline": true
+}

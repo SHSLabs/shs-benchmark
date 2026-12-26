@@ -1,0 +1,6 @@
+{
+  "title": "Feature: c03t05_bank_transfer",
+  "prompt": "File bank.py currently provides: class Account: deposit(a), balance().\n\nExtend it: Add withdraw(a) (raise ValueError if insufficient or a<=0) and transfer(other,a) moving money with same validation, atomic on failure.\n\nKeep existing behavior working. Edit bank.py in place.",
+  "category": "c03_feature",
+  "max_points": 20
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Implement slugify(text)",
+  "prompt": "Create solution.py in the current directory implementing exactly:\n\nslugify(text)\n\nConvert text to a URL slug: lowercase, replace any run of non-alphanumeric characters with a single '-', strip leading/trailing '-'. Empty or symbol-only input returns ''.\n\nOnly solution.py is needed. Make sure it imports cleanly with no side effects.",
+  "category": "c01_code_generation",
+  "max_points": 20
+}

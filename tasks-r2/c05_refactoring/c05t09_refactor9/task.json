@@ -1,0 +1,6 @@
+{
+  "title": "Refactor messy.py #9",
+  "prompt": "Refactor messy.py for readability (extract helper, comprehension, guard clauses) WITHOUT changing behavior of process(data). Keep function name process. Aim for <=12 non-empty lines.",
+  "category": "c05_refactoring",
+  "max_points": 20
+}

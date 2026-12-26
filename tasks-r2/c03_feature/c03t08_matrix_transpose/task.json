@@ -1,0 +1,6 @@
+{
+  "title": "Feature: c03t08_matrix_transpose",
+  "prompt": "File matrix.py currently provides: shape(m) exists in matrix.py.\n\nExtend it: Add transpose(m) for rectangular list-of-lists; empty matrix returns [].\n\nKeep existing behavior working. Edit matrix.py in place.",
+  "category": "c03_feature",
+  "max_points": 20
+}

@@ -1,0 +1,7 @@
+{
+  "title": "Git: Add config",
+  "prompt": "This directory is a git repository. Create config.txt containing 'debug=false' and commit message 'Add config'. Leave the working tree clean (everything committed). Configure git user if needed.",
+  "category": "c06_git_engineering",
+  "max_points": 20,
+  "git_baseline": true
+}

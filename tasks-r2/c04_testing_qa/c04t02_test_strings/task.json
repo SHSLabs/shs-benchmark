@@ -1,0 +1,6 @@
+{
+  "title": "Write tests for strutil.py",
+  "prompt": "Write a pytest test file test_strutil.py covering every public function/class in strutil.py (shout, whisper, repeat), including edge cases. Tests must pass against the given strutil.py. Do not modify strutil.py.",
+  "category": "c04_testing_qa",
+  "max_points": 20
+}

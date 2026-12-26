@@ -1,0 +1,6 @@
+{
+  "title": "Write tests for stack2.py",
+  "prompt": "Write a pytest test file test_stack2.py covering every public function/class in stack2.py (push, pop, peek), including edge cases. Tests must pass against the given stack2.py. Do not modify stack2.py.",
+  "category": "c04_testing_qa",
+  "max_points": 20
+}

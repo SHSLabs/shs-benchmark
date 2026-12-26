@@ -1,0 +1,6 @@
+{
+  "title": "Fix bug: add_item",
+  "prompt": "The file buggy.py has a bug. Fix it in place so this spec holds:\n\nadd_item(x) returns a NEW list each call containing x plus previous items passed in the same call sequence must NOT leak between independent calls: add_item(1)==[1] and a later add_item(2)==[2]. Optional second arg lst appends to it.\n\nKeep the same function name and signature.",
+  "category": "c02_debugging",
+  "max_points": 20
+}

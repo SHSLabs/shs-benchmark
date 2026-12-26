@@ -1,0 +1,6 @@
+{
+  "title": "Fix bug: total_price",
+  "prompt": "The file buggy.py has a bug. Fix it in place so this spec holds:\n\ntotal_price(prices) returns sum rounded to 2 decimals as float (e.g. [0.1,0.2] -> 0.3 exactly).\n\nKeep the same function name and signature.",
+  "category": "c02_debugging",
+  "max_points": 20
+}

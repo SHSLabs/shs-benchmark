@@ -1,0 +1,6 @@
+{
+  "title": "Implement word_freq(text)",
+  "prompt": "Create solution.py in the current directory implementing exactly:\n\nword_freq(text)\n\nReturn dict of lowercase word counts. Words are sequences of letters/digits; punctuation separates. Empty text -> {}.\n\nOnly solution.py is needed. Make sure it imports cleanly with no side effects.",
+  "category": "c01_code_generation",
+  "max_points": 20
+}

@@ -1,0 +1,7 @@
+{
+  "title": "Remember india-1",
+  "prompt": "Remember this codeword for the next message: india-1. Reply with just 'noted' and do not create any files yet.",
+  "category": "c08_memory",
+  "max_points": 20,
+  "prompt2": "Now create the file status.txt in the current directory containing exactly the codeword I told you in the previous message, followed by a newline. Nothing else in the file."
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Feature: c03t01_cart_discount",
+  "prompt": "File cart.py currently provides: class Cart: add(price), total().\n\nExtend it: Add method apply_discount(percent) that reduces the total by percent (0-100) for subsequent total() calls; multiple discounts stack multiplicatively. Invalid percent raises ValueError.\n\nKeep existing behavior working. Edit cart.py in place.",
+  "category": "c03_feature",
+  "max_points": 20
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Write tests for convert.py",
+  "prompt": "Write a pytest test file test_convert.py covering every public function/class in convert.py (km_to_miles, kg_to_lb), including edge cases. Tests must pass against the given convert.py. Do not modify convert.py.",
+  "category": "c04_testing_qa",
+  "max_points": 20
+}

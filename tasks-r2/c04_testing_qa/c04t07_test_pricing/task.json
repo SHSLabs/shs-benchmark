@@ -1,0 +1,6 @@
+{
+  "title": "Write tests for pricing.py",
+  "prompt": "Write a pytest test file test_pricing.py covering every public function/class in pricing.py (with_tax, discount), including edge cases. Tests must pass against the given pricing.py. Do not modify pricing.py.",
+  "category": "c04_testing_qa",
+  "max_points": 20
+}

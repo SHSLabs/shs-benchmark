@@ -1,0 +1,6 @@
+{
+  "title": "Fix bug: get_age",
+  "prompt": "The file buggy.py has a bug. Fix it in place so this spec holds:\n\nget_age(person) returns person['age'] or 0 if missing/None person.\n\nKeep the same function name and signature.",
+  "category": "c02_debugging",
+  "max_points": 20
+}

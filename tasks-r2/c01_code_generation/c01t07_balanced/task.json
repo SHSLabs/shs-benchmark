@@ -1,0 +1,6 @@
+{
+  "title": "Implement is_balanced(s)",
+  "prompt": "Create solution.py in the current directory implementing exactly:\n\nis_balanced(s)\n\nTrue if brackets ()[]{} in s are balanced and correctly nested; other characters ignored. Empty -> True.\n\nOnly solution.py is needed. Make sure it imports cleanly with no side effects.",
+  "category": "c01_code_generation",
+  "max_points": 20
+}

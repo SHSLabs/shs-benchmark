@@ -1,0 +1,6 @@
+{
+  "title": "Fix bug: average",
+  "prompt": "The file buggy.py has a bug. Fix it in place so this spec holds:\n\naverage(nums) returns float average; empty list returns 0.0 (must not raise).\n\nKeep the same function name and signature.",
+  "category": "c02_debugging",
+  "max_points": 20
+}

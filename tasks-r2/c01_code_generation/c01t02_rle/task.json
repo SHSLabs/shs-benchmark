@@ -1,0 +1,6 @@
+{
+  "title": "Implement rle_encode(s)",
+  "prompt": "Create solution.py in the current directory implementing exactly:\n\nrle_encode(s)\n\nRun-length encode: 'aaabbc' -> 'a3b2c1'. Empty string -> ''. Digits in input are encoded like any char.\n\nOnly solution.py is needed. Make sure it imports cleanly with no side effects.",
+  "category": "c01_code_generation",
+  "max_points": 20
+}

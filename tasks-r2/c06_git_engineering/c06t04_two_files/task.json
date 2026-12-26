@@ -1,0 +1,7 @@
+{
+  "title": "Git: Add a and b",
+  "prompt": "This directory is a git repository. Create a.txt ('A\\n') and b.txt ('B\\n'), commit both in ONE commit message 'Add a and b'. Leave the working tree clean (everything committed). Configure git user if needed.",
+  "category": "c06_git_engineering",
+  "max_points": 20,
+  "git_baseline": true
+}

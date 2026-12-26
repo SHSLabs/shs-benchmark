@@ -1,0 +1,6 @@
+{
+  "title": "Implement median(nums)",
+  "prompt": "Create solution.py in the current directory implementing exactly:\n\nmedian(nums)\n\nReturn the median of a list of numbers as float. Even length: average of the two middle values. Empty list raises ValueError.\n\nOnly solution.py is needed. Make sure it imports cleanly with no side effects.",
+  "category": "c01_code_generation",
+  "max_points": 20
+}

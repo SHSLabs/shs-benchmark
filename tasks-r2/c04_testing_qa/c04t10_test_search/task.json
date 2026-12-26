@@ -1,0 +1,6 @@
+{
+  "title": "Write tests for search.py",
+  "prompt": "Write a pytest test file test_search.py covering every public function/class in search.py (find_first, count_occ), including edge cases. Tests must pass against the given search.py. Do not modify search.py.",
+  "category": "c04_testing_qa",
+  "max_points": 20
+}

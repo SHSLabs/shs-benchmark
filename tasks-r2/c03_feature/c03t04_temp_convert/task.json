@@ -1,0 +1,6 @@
+{
+  "title": "Feature: c03t04_temp_convert",
+  "prompt": "File temp.py currently provides: c_to_f(c) exists.\n\nExtend it: Add f_to_c(f) and c_to_k(c) (Kelvin = c+273.15), each rounded to 2 decimals.\n\nKeep existing behavior working. Edit temp.py in place.",
+  "category": "c03_feature",
+  "max_points": 20
+}

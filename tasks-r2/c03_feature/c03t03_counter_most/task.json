@@ -1,0 +1,6 @@
+{
+  "title": "Feature: c03t03_counter_most",
+  "prompt": "File counter.py currently provides: class Counter: add(word), count(word).\n\nExtend it: Add most_common(n) returning list of (word,count) sorted by count desc, then word asc, top n.\n\nKeep existing behavior working. Edit counter.py in place.",
+  "category": "c03_feature",
+  "max_points": 20
+}

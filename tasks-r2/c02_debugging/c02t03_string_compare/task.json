@@ -1,0 +1,6 @@
+{
+  "title": "Fix bug: is_yes",
+  "prompt": "The file buggy.py has a bug. Fix it in place so this spec holds:\n\nis_yes(s) returns True for 'yes' in any case with surrounding whitespace, else False.\n\nKeep the same function name and signature.",
+  "category": "c02_debugging",
+  "max_points": 20
+}

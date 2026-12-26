@@ -1,0 +1,6 @@
+{
+  "title": "Implement chunk(lst, size)",
+  "prompt": "Create solution.py in the current directory implementing exactly:\n\nchunk(lst, size)\n\nSplit list into sublists of length size (last may be shorter). size<1 raises ValueError. Empty list -> [].\n\nOnly solution.py is needed. Make sure it imports cleanly with no side effects.",
+  "category": "c01_code_generation",
+  "max_points": 20
+}

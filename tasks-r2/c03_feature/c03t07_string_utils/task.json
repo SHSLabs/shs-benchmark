@@ -1,0 +1,6 @@
+{
+  "title": "Feature: c03t07_string_utils",
+  "prompt": "File utils.py currently provides: reverse(s) exists in utils.py.\n\nExtend it: Add is_palindrome(s) ignoring case and non-alphanumerics, and count_vowels(s) counting aeiou any case.\n\nKeep existing behavior working. Edit utils.py in place.",
+  "category": "c03_feature",
+  "max_points": 20
+}

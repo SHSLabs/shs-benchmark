@@ -1,0 +1,6 @@
+{
+  "title": "Write tests for calc.py",
+  "prompt": "Write a pytest test file test_calc.py covering every public function/class in calc.py (add, sub, mul, div), including edge cases. Tests must pass against the given calc.py. Do not modify calc.py.",
+  "category": "c04_testing_qa",
+  "max_points": 20
+}

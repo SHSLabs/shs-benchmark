@@ -1,0 +1,6 @@
+{
+  "title": "CLI calculator #4",
+  "prompt": "Create app.py: a CLI taking numbers as positional args, --op {sum,avg,max,min} (default sum), and --json flag. Normal output prints just the result value. With --json prints {\"op\": <op>, \"result\": <value>}. With no numbers: print 'no numbers' to stderr and exit code 2. Must work as: python3 app.py --op avg --json 2 4",
+  "category": "c10_e2e",
+  "max_points": 20
+}

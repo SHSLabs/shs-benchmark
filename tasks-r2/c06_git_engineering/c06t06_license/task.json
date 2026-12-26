@@ -1,0 +1,7 @@
+{
+  "title": "Git: Add license",
+  "prompt": "This directory is a git repository. Create LICENSE containing 'MIT' and commit message 'Add license'. Leave the working tree clean (everything committed). Configure git user if needed.",
+  "category": "c06_git_engineering",
+  "max_points": 20,
+  "git_baseline": true
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Implement to_roman(n)",
+  "prompt": "Create solution.py in the current directory implementing exactly:\n\nto_roman(n)\n\nConvert integer 1..3999 to Roman numeral string. Out of range raises ValueError.\n\nOnly solution.py is needed. Make sure it imports cleanly with no side effects.",
+  "category": "c01_code_generation",
+  "max_points": 20
+}

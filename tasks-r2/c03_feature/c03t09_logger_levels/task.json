@@ -1,0 +1,6 @@
+{
+  "title": "Feature: c03t09_logger_levels",
+  "prompt": "File logger.py currently provides: class Logger: log(msg) appends to .messages.\n\nExtend it: Add level methods info/warn/error(msg) appending 'INFO: msg' etc. to messages, and filter(level) returning only messages of that level (exact prefix, case-insensitive arg).\n\nKeep existing behavior working. Edit logger.py in place.",
+  "category": "c03_feature",
+  "max_points": 20
+}

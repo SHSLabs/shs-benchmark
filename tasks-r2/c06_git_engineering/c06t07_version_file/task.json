@@ -1,0 +1,7 @@
+{
+  "title": "Git: Release 1.0.0",
+  "prompt": "This directory is a git repository. Create VERSION containing '1.0.0' and commit message 'Release 1.0.0'. Leave the working tree clean (everything committed). Configure git user if needed.",
+  "category": "c06_git_engineering",
+  "max_points": 20,
+  "git_baseline": true
+}

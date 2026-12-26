@@ -1,0 +1,6 @@
+{
+  "title": "Feature: c03t10_range_set",
+  "prompt": "File rangeset.py currently provides: class RangeSet: add(lo,hi) inclusive ints, contains(x).\n\nExtend it: Add size() = number of distinct integers covered (overlaps counted once) and merge behavior must hold for overlapping/adjacent ranges.\n\nKeep existing behavior working. Edit rangeset.py in place.",
+  "category": "c03_feature",
+  "max_points": 20
+}

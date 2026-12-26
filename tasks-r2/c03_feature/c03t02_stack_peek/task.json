@@ -1,0 +1,6 @@
+{
+  "title": "Feature: c03t02_stack_peek",
+  "prompt": "File stack.py currently provides: class Stack: push(x), pop(), is_empty().\n\nExtend it: Add peek() returning top item without removing (None if empty) and size() returning count.\n\nKeep existing behavior working. Edit stack.py in place.",
+  "category": "c03_feature",
+  "max_points": 20
+}

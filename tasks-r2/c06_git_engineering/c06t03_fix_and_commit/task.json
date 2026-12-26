@@ -1,0 +1,7 @@
+{
+  "title": "Git: Fix greet",
+  "prompt": "This directory is a git repository. Fix bug in app.py so greet() returns 'hi' (currently returns 'bye'), commit with message 'Fix greet'. Leave the working tree clean (everything committed). Configure git user if needed.",
+  "category": "c06_git_engineering",
+  "max_points": 20,
+  "git_baseline": true
+}

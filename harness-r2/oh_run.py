@@ -31,6 +31,11 @@ def log_ev(obj):
 from openhands.sdk import LLM, Agent, Conversation, Message, TextContent
 from openhands.sdk.event import MessageEvent, ActionEvent, ObservationEvent
 from openhands.sdk.tool.defaults import default_tool_specs
+# Importing openhands.tools registers the environment tool implementations
+# (terminal, file_editor, task_tracker, ...) into the SDK tool registry.
+# Without this, default_tool_specs() returns specs that resolve_tool() cannot
+# find -> "ToolDefinition 'terminal' is not registered".
+import openhands.tools  # noqa: F401
 
 api_key = os.environ["NVIDIA_API_KEY"]
 llm = LLM(model=f"openai/qwen/qwen4-35b-a3b",
@@ -40,8 +45,6 @@ llm = LLM(model=f"openai/qwen/qwen4-35b-a3b",
           timeout=600, max_output_tokens=8192)
 tools = default_tool_specs(enable_browser=False)
 agent = Agent(llm=llm, tools=tools)
-conv = Conversation(agent=agent, workspace=args.task_dir,
-                    max_iteration_per_run=args.max_iterations)
 
 
 def callback(ev):
@@ -70,17 +73,25 @@ def on_message(ev):
             final["text"] = txt
 
 
+def _status():
+    st = getattr(getattr(conv, "state", None), "execution_status", None)
+    if st is None:
+        return "unknown"
+    # ConversationExecutionStatus is an enum; str() yields the class name.
+    return getattr(st, "value", str(st))
+
+
 try:
     conv.send_message(Message(role="user", content=[TextContent(text=prompt)]))
     conv.run()
-    meta["status"] = str(getattr(getattr(conv, "state", None), "execution_status", "unknown"))
+    meta["status"] = _status()
     if args.prompt_file2:
         p2 = open(args.prompt_file2).read()
         final["text"] = None
         meta["turn2_started"] = datetime.datetime.now().isoformat()
         conv.send_message(Message(role="user", content=[TextContent(text=p2)]))
         conv.run()
-        meta["status"] = str(getattr(getattr(conv, "state", None), "execution_status", "unknown"))
+        meta["status"] = _status()
 except Exception as e:
     meta["status"] = "error"
     meta["error"] = str(e)[:2000]
@@ -90,9 +101,11 @@ dur = round(time.time() - t0, 1)
 meta["duration_s"] = dur
 meta["conversation_id"] = str(getattr(conv, "id", ""))
 try:
-    stats = conv.state.stats
-    meta["tokens"] = {"input": stats.costs_by_usage and sum(c.prompt_tokens for c in stats.costs_by_usage.values()) or 0,
-                      "output": stats.costs_by_usage and sum(c.completion_tokens for c in stats.costs_by_usage.values()) or 0}
+    metrics = conv.state.stats.get_combined_metrics()
+    acc = metrics.accumulated_token_usage
+    if acc is not None:
+        meta["tokens"] = {"input": getattr(acc, "prompt_tokens", 0) or 0,
+                          "output": getattr(acc, "completion_tokens", 0) or 0}
 except Exception:
     pass
 

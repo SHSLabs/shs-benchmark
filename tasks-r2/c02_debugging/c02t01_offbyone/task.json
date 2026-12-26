@@ -1,0 +1,6 @@
+{
+  "title": "Fix bug: sum_range",
+  "prompt": "The file buggy.py has a bug. Fix it in place so this spec holds:\n\nsum_range(n) should return sum of 1..n inclusive (sum_range(5)=15, sum_range(0)=0).\n\nKeep the same function name and signature.",
+  "category": "c02_debugging",
+  "max_points": 20
+}
