@@ -1,0 +1,39 @@
+{
+  "agent": "shs-code",
+  "category": "c03_feature",
+  "task": "c03t02_stack_peek",
+  "title": "Feature: c03t02_stack_peek",
+  "started": "2026-12-26T22:35:24.380981",
+  "duration_s": 413.6,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c03t02_stack_peek",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "peek_size",
+      "points": 10,
+      "max": 10,
+      "passed": true
+    },
+    {
+      "name": "empty_peek",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-26T22:42:18.125434"
+}

@@ -1,0 +1,33 @@
+{
+  "agent": "claude-code",
+  "category": "c08_memory",
+  "task": "c08t02_codeword",
+  "title": "Remember bravo-3",
+  "started": "2026-12-27T05:08:51.109491",
+  "duration_s": 7.7,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "2.1.355",
+  "session_id": "d1a1ec71-9901-4bca-93c5-a8c7597acb80",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "file",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    },
+    {
+      "name": "exact",
+      "points": 14,
+      "max": 14,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T05:08:58.847471"
+}

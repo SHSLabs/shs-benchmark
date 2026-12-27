@@ -1,0 +1,45 @@
+{
+  "agent": "claude-code",
+  "category": "c02_debugging",
+  "task": "c02t05_sort_desc",
+  "title": "Fix bug: top3",
+  "started": "2026-12-27T04:03:48.233089",
+  "duration_s": 10.9,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "2.1.355",
+  "session_id": "94cd6ac8-b032-43db-8f82-084f837416fd",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "case1",
+      "points": 5,
+      "max": 5,
+      "passed": true
+    },
+    {
+      "name": "case2",
+      "points": 5,
+      "max": 5,
+      "passed": true
+    },
+    {
+      "name": "case3",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T04:03:59.191187"
+}

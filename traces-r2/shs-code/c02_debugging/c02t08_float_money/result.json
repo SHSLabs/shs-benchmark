@@ -1,0 +1,45 @@
+{
+  "agent": "shs-code",
+  "category": "c02_debugging",
+  "task": "c02t08_float_money",
+  "title": "Fix bug: total_price",
+  "started": "2026-12-26T20:53:15.712758",
+  "duration_s": 420,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "?",
+  "session_id": "",
+  "rc": 124,
+  "provider_error_retry": true,
+  "points": 15,
+  "max_points": 20,
+  "passed": false,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "case1",
+      "points": 5,
+      "max": 5,
+      "passed": true
+    },
+    {
+      "name": "case2",
+      "points": 0,
+      "max": 5,
+      "passed": false
+    },
+    {
+      "name": "case3",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-26T21:15:46.096397"
+}

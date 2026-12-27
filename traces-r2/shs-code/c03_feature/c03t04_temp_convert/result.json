@@ -1,0 +1,39 @@
+{
+  "agent": "shs-code",
+  "category": "c03_feature",
+  "task": "c03t04_temp_convert",
+  "title": "Feature: c03t04_temp_convert",
+  "started": "2026-12-26T22:48:58.777744",
+  "duration_s": 283.5,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c03t04_temp_convert",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "f_to_c",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "c_to_k",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-26T22:53:42.336057"
+}

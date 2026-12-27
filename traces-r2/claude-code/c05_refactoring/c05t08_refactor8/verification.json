@@ -1,0 +1,26 @@
+{
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "behavior",
+      "points": 10,
+      "max": 10,
+      "passed": true
+    },
+    {
+      "name": "cleaner",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    },
+    {
+      "name": "no_globals_pollution",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,26 @@
+{
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "transpose",
+      "points": 10,
+      "max": 10,
+      "passed": true
+    },
+    {
+      "name": "empty",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,33 @@
+{
+  "agent": "claude-code",
+  "category": "c08_memory",
+  "task": "c08t05_codeword",
+  "title": "Remember echo-2",
+  "started": "2026-12-27T05:09:16.440869",
+  "duration_s": 4.7,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "2.1.355",
+  "session_id": "f0814969-86ce-4508-8523-7fd66c0cc647",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "file",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    },
+    {
+      "name": "exact",
+      "points": 14,
+      "max": 14,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T05:09:21.219271"
+}

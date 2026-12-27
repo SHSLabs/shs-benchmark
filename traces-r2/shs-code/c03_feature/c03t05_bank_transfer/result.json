@@ -1,0 +1,39 @@
+{
+  "agent": "shs-code",
+  "category": "c03_feature",
+  "task": "c03t05_bank_transfer",
+  "title": "Feature: c03t05_bank_transfer",
+  "started": "2026-12-26T22:53:42.351080",
+  "duration_s": 420,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "?",
+  "session_id": "",
+  "rc": 124,
+  "provider_error_retry": true,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "transfer",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "insufficient",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-26T23:16:12.772003"
+}

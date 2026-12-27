@@ -1,0 +1,51 @@
+{
+  "agent": "shs-code",
+  "category": "c01_code_generation",
+  "task": "c01t01_slugify",
+  "title": "Implement slugify(text)",
+  "started": "2026-12-26T23:13:16.386872",
+  "duration_s": 247.1,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c01t01_slugify",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "exists",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "case1",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "case2",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "case3",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "case4",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-26T23:17:23.549519"
+}

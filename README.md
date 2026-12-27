@@ -28,3 +28,16 @@ Every task is scored 0–20 by its `verify.py` against the agent's workspace —
 ## Reproducibility
 
 `harness/gen_tasks_*.py` regenerate all 50 tasks deterministically. Every verifier was self-tested against a golden solution and yields exactly 20/20 (see commit history).
+
+---
+
+## Round 2 (2026-12-26/27) — SHS-Code vs Claude Code
+
+Head-to-head on **100 fresh tasks** (10 categories × 10), both agents powered by the identical model **`qwen/qwen4-35b-a3b` via NVIDIA NIM** (~40 RPM). Identical prompts, baselines, step caps and timeouts; fresh workspace per run; SHS-Code ran all 100 first, then Claude Code.
+
+| Rank | Agent | Score |
+|---|---|---:|
+| 1 | **SHS-Code v4.4.1** | **1977/2000** |
+| 2 | Claude Code 2.1.355 | 1939/2000 |
+
+Full report with per-category and per-task scores, verifier corrections and caveats: **[FINAL_COMPARISON-R2.md](FINAL_COMPARISON-R2.md)** · machine-readable aggregate: `results-r2.json` · tasks in `tasks-r2/`, harness in `harness-r2/`.

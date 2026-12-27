@@ -1,0 +1,39 @@
+{
+  "agent": "claude-code",
+  "category": "c07_long_horizon",
+  "task": "c07t03_miniapp3",
+  "title": "Mini shop app #3",
+  "started": "2026-12-27T05:00:03.576897",
+  "duration_s": 38.0,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "2.1.355",
+  "session_id": "25afc9ec-0563-43ee-8bdf-920a9dd8503e",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "cart_math",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "receipt",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "files",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T05:04:04.940052"
+}

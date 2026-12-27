@@ -1,0 +1,45 @@
+{
+  "agent": "shs-code",
+  "category": "c01_code_generation",
+  "task": "c01t03_median",
+  "title": "Implement median(nums)",
+  "started": "2026-12-26T23:20:31.218482",
+  "duration_s": 244.5,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c01t03_median",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "exists",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "case1",
+      "points": 5,
+      "max": 5,
+      "passed": true
+    },
+    {
+      "name": "case2",
+      "points": 5,
+      "max": 5,
+      "passed": true
+    },
+    {
+      "name": "case3",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-26T23:24:35.837570"
+}

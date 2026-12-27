@@ -1,0 +1,33 @@
+{
+  "agent": "shs-code",
+  "category": "c08_memory",
+  "task": "c08t08_codeword",
+  "title": "Remember hotel-6",
+  "started": "2026-12-27T03:10:35.757658",
+  "duration_s": 34.6,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c08t08_codeword",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "file",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    },
+    {
+      "name": "exact",
+      "points": 14,
+      "max": 14,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T03:11:10.415764"
+}

@@ -1,0 +1,39 @@
+{
+  "agent": "shs-code",
+  "category": "c02_debugging",
+  "task": "c02t09_copy_list",
+  "title": "Fix bug: doubled",
+  "started": "2026-12-26T21:15:46.195235",
+  "duration_s": 290.9,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c02t09_copy_list",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "result",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "no_mutation",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-26T21:36:07.348837"
+}

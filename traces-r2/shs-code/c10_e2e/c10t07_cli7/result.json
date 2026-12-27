@@ -1,0 +1,45 @@
+{
+  "agent": "shs-code",
+  "category": "c10_e2e",
+  "task": "c10t07_cli7",
+  "title": "CLI calculator #7",
+  "started": "2026-12-27T03:49:25.374611",
+  "duration_s": 88.9,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c10t07_cli7",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "sum",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    },
+    {
+      "name": "avg_json",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "max",
+      "points": 3,
+      "max": 3,
+      "passed": true
+    },
+    {
+      "name": "empty_rc",
+      "points": 3,
+      "max": 3,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T03:50:54.497730"
+}

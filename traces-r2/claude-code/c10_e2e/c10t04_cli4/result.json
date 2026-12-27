@@ -1,0 +1,45 @@
+{
+  "agent": "claude-code",
+  "category": "c10_e2e",
+  "task": "c10t04_cli4",
+  "title": "CLI calculator #4",
+  "started": "2026-12-27T05:17:49.202029",
+  "duration_s": 49.5,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "2.1.355",
+  "session_id": "dde937b5-5df8-4484-9fae-0ea80b5d9b43",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "sum",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    },
+    {
+      "name": "avg_json",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "max",
+      "points": 3,
+      "max": 3,
+      "passed": true
+    },
+    {
+      "name": "empty_rc",
+      "points": 3,
+      "max": 3,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T05:18:38.970953"
+}

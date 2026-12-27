@@ -1,0 +1,39 @@
+{
+  "agent": "shs-code",
+  "category": "c04_testing_qa",
+  "task": "c04t09_test_convert",
+  "title": "Write tests for convert.py",
+  "started": "2026-12-27T01:47:39.819077",
+  "duration_s": 66.4,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c04t09_test_convert",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "test_file_exists",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "tests_pass",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "coverage",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T01:48:46.527530"
+}

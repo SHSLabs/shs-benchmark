@@ -1,0 +1,33 @@
+{
+  "agent": "claude-code",
+  "category": "c08_memory",
+  "task": "c08t04_codeword",
+  "title": "Remember delta-5",
+  "started": "2026-12-27T05:09:11.675174",
+  "duration_s": 4.7,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "2.1.355",
+  "session_id": "b373c75b-1c52-41c5-adc5-a0aad497da29",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "file",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    },
+    {
+      "name": "exact",
+      "points": 14,
+      "max": 14,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T05:09:16.439281"
+}

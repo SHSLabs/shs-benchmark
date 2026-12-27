@@ -1,0 +1,39 @@
+{
+  "agent": "claude-code",
+  "category": "c02_debugging",
+  "task": "c02t02_mutable_default",
+  "title": "Fix bug: add_item",
+  "started": "2026-12-27T04:02:14.263872",
+  "duration_s": 41.1,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "2.1.355",
+  "session_id": "4a10b4fd-e744-461a-bc0d-d7d2dd95c50d",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "no_leak",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "explicit",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T04:02:55.434055"
+}

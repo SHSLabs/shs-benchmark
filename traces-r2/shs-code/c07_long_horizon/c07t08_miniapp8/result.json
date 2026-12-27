@@ -1,0 +1,45 @@
+{
+  "agent": "shs-code",
+  "category": "c07_long_horizon",
+  "task": "c07t08_miniapp8",
+  "title": "Mini shop app #8",
+  "started": "2026-12-27T02:54:49.968821",
+  "duration_s": 179.2,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c07t08_miniapp8",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "cart_math",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "receipt",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "files",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T02:57:49.237894",
+  "reverified": {
+    "at": "2026-12-27T04:45:46.292499+00:00",
+    "reason": "JD-approved c07 verifier fix 2026-12-27: receipt() returning list of lines accepted (prompt said returns lines); old verifier required string",
+    "original_points": 12,
+    "original_passed": false
+  }
+}

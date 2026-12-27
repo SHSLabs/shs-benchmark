@@ -1,0 +1,33 @@
+{
+  "agent": "shs-code",
+  "category": "c03_feature",
+  "task": "c03t10_range_set",
+  "title": "Feature: c03t10_range_set",
+  "started": "2026-12-27T00:37:44.358611",
+  "duration_s": 345.6,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c03t10_range_set",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "rangeset",
+      "points": 16,
+      "max": 16,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T00:59:00.268351"
+}

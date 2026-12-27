@@ -1,0 +1,26 @@
+{
+  "points": 12,
+  "max_points": 20,
+  "passed": false,
+  "checks": [
+    {
+      "name": "test_file_exists",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "tests_pass",
+      "points": 0,
+      "max": 8,
+      "passed": false
+    },
+    {
+      "name": "coverage",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    }
+  ],
+  "error": null
+}

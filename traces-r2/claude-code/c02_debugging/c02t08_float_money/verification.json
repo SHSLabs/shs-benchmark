@@ -1,0 +1,32 @@
+{
+  "points": 15,
+  "max_points": 20,
+  "passed": false,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "case1",
+      "points": 5,
+      "max": 5,
+      "passed": true
+    },
+    {
+      "name": "case2",
+      "points": 0,
+      "max": 5,
+      "passed": false
+    },
+    {
+      "name": "case3",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    }
+  ],
+  "error": null
+}

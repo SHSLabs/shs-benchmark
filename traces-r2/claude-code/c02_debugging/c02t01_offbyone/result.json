@@ -1,0 +1,45 @@
+{
+  "agent": "claude-code",
+  "category": "c02_debugging",
+  "task": "c02t01_offbyone",
+  "title": "Fix bug: sum_range",
+  "started": "2026-12-27T04:01:36.204210",
+  "duration_s": 38.0,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "2.1.355",
+  "session_id": "e1ca0427-eba5-4aa9-8d94-dde2723257fd",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "case1",
+      "points": 5,
+      "max": 5,
+      "passed": true
+    },
+    {
+      "name": "case2",
+      "points": 5,
+      "max": 5,
+      "passed": true
+    },
+    {
+      "name": "case3",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T04:02:14.261664"
+}

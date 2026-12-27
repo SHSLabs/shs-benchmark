@@ -1,0 +1,39 @@
+{
+  "agent": "shs-code",
+  "category": "c09_multi_agent",
+  "task": "c09t08_pipeline8",
+  "title": "Pipeline team #8",
+  "started": "2026-12-27T03:28:57.969231",
+  "duration_s": 188.6,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c09t08_pipeline8",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "plan",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "pipeline",
+      "points": 10,
+      "max": 10,
+      "passed": true
+    },
+    {
+      "name": "empty",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T03:32:06.615495"
+}

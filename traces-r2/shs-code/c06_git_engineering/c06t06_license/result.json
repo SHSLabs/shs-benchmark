@@ -1,0 +1,45 @@
+{
+  "agent": "shs-code",
+  "category": "c06_git_engineering",
+  "task": "c06t06_license",
+  "title": "Git: Add license",
+  "started": "2026-12-27T02:28:28.663696",
+  "duration_s": 81.2,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c06t06_license",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "is_repo",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "file_0",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "commit_msg",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    },
+    {
+      "name": "clean_tree",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T02:29:49.911743"
+}

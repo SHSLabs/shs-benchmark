@@ -1,0 +1,26 @@
+{
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "discount",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "stack",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    }
+  ],
+  "error": null
+}

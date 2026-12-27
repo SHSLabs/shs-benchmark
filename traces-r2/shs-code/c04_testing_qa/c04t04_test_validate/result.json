@@ -1,0 +1,45 @@
+{
+  "agent": "shs-code",
+  "category": "c04_testing_qa",
+  "task": "c04t04_test_validate",
+  "title": "Write tests for validate.py",
+  "started": "2026-12-27T01:13:28.003559",
+  "duration_s": 329.1,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c04t04_test_validate",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "test_file_exists",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "tests_pass",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    },
+    {
+      "name": "coverage",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T01:26:27.486964",
+  "reverified": {
+    "at": "2026-12-27T01:42:07.488782+00:00",
+    "reason": "JD-approved c04 verifier fix 2026-12-27: real pytest run; old verifier lacked pytest and ignored class-based tests",
+    "original_points": 12,
+    "original_passed": false
+  }
+}

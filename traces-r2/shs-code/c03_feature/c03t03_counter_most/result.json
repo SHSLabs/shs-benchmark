@@ -1,0 +1,39 @@
+{
+  "agent": "shs-code",
+  "category": "c03_feature",
+  "task": "c03t03_counter_most",
+  "title": "Feature: c03t03_counter_most",
+  "started": "2026-12-26T22:42:18.169004",
+  "duration_s": 400.5,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "4.4.1",
+  "session_id": "bench-c03t03_counter_most",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "most_common",
+      "points": 10,
+      "max": 10,
+      "passed": true
+    },
+    {
+      "name": "tie",
+      "points": 6,
+      "max": 6,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-26T22:48:58.741956"
+}

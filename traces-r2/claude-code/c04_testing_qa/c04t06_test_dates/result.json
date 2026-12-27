@@ -1,0 +1,39 @@
+{
+  "agent": "claude-code",
+  "category": "c04_testing_qa",
+  "task": "c04t06_test_dates",
+  "title": "Write tests for dateutil.py",
+  "started": "2026-12-27T04:38:57.257522",
+  "duration_s": 176.7,
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "nvidia-nim",
+  "agent_version": "2.1.355",
+  "session_id": "ec046733-77e8-470b-a840-88a47aafef75",
+  "rc": 0,
+  "provider_error_retry": false,
+  "points": 12,
+  "max_points": 20,
+  "passed": false,
+  "checks": [
+    {
+      "name": "test_file_exists",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "tests_pass",
+      "points": 0,
+      "max": 8,
+      "passed": false
+    },
+    {
+      "name": "coverage",
+      "points": 8,
+      "max": 8,
+      "passed": true
+    }
+  ],
+  "verify_error": null,
+  "timestamp": "2026-12-27T04:41:54.048519"
+}

@@ -1,0 +1,20 @@
+{
+  "points": 20,
+  "max_points": 20,
+  "passed": true,
+  "checks": [
+    {
+      "name": "imports",
+      "points": 4,
+      "max": 4,
+      "passed": true
+    },
+    {
+      "name": "rangeset",
+      "points": 16,
+      "max": 16,
+      "passed": true
+    }
+  ],
+  "error": null
+}
