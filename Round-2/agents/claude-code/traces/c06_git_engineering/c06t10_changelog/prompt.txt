@@ -1,0 +1,1 @@
+This directory is a git repository. Create CHANGELOG.md containing '## 1.0.0' and commit message 'Add changelog'. Leave the working tree clean (everything committed). Configure git user if needed.

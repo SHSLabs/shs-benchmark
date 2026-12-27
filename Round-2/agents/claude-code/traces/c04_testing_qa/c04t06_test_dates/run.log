@@ -1,0 +1,24 @@
+agent: claude-code
+category: c04_testing_qa
+task: c04t06_test_dates
+started: 2026-12-27T04:38:57.257522
+model: qwen/qwen4-35b-a3b
+provider: nvidia-nim (https://integrate.api.nvidia.com/v1)
+version: 2.1.355
+session_id: ec046733-77e8-470b-a840-88a47aafef75
+rc: 0
+duration_s: 176.7
+steps_cap: 30
+timeout_cap: 420
+attempts: 1
+provider_error_flag: False
+
+=== STDOUT ===
+--- TURN 1 rc=0 ---
+{"duration_api_ms":158533,"stop_reason":"end_turn","session_id":"ec046733-77e8-470b-a840-88a47aafef75","total_cost_usd":0.4798751999999999,"usage":{"input_tokens":39966,"cache_creation_input_tokens":0,"cache_read_input_tokens":585024,"output_tokens":12298,"output_tokens_details":{"thinking_tokens":0},"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0},"inference_geo":"","iterations":[],"speed":"standard","fallback_credit":null},"modelUsage":{"claude-sonnet-4-5":{"inputTokens":39966,"outputTokens":12298,"cacheReadInputTokens":585024,"cacheCreationInputTokens":0,"webSearchRequests":0,"costUSD":0.4798751999999999,"contextWindow":200000,"maxOutputTokens":32000,"thinkingTokens":0,"cacheCreationEphemeral5mInputTokens":0,"cacheCreationEphemeral1hInputTokens":0,"canonicalModel":"claude-sonnet-4-5","provider":"firstParty","costBasis":"list"}},"permission_denials":[],"terminal_reason":"completed","fast_mode_state":"off","fast_mode_disabled_reason":"sdk_opt_in_required","subagent_stats":{"spawned":0,"requested":{"background":0,"foreground":0,"unset":0},"started_in_background":0,"max_depth":0,"spawned_by_subagents":0,"completed":0,"failed":0,"killed":{"parent":0,"user":0,"system":0},"refused":{"depth_limit":0,"concurrency_limit":0,"budget":0},"by_type":{}},"safety_stops":0,"is_error":false,"num_turns":25,"subtype":"success","api_error_status":null,"result":"Wrote `test_dateutil.py` — 73 tests, all passing against the unmodified `dateutil.py`.\n\n**Coverage** of both public functions:\n- Each branch of the leap rule in isolation (`%4`, `%100`, `%400`), plus the non-positive side of the domain (`0`, `-4`, `-100`, `-400`, `-2000`)\n- Exhaustive agreement with `calendar.isleap`/`monthrange` over a full 400-year cycle, and with `datetime.date(y, 2, 29)` across years 1–9998\n- Structural properties: 400-year periodicity, exactly 97 leap years per cycle, `days_in_feb` only ever returns 28 or 29, and Feb 29 is a valid date exactly when `days_in_feb` says 29\n- Return types (`is True`/`is False`, not merely truthy), large years, and `TypeError` on non-numeric input\n\n**Two things worth flagging:**\n\n1. **Name collision.** The module is called `dateutil.py`, which shadows the installed `python-dateutil` package. A plain `import dateutil` would resolve correctly from this directory but is fragile, so the test loads the file by path via `importlib` and asserts it isn't the installed package.\n\n2. **Mutation-tested.** I ran the suite against 13 mutated copies of the module (dropped clauses, `or`→`and`, swapped February lengths, off-by-one, behavior-changing rebinds). All were caught. One mutant survived — `is_leap = lambda y: <same expression>` — but that's an *equivalent* mutant: it rebinds the name to identical behavior, so no test could distinguish it. I added a check that both functions are the module's own definitions, which catches rebinds that do change behavior.\n\nI also corrected two of my own initial mistakes: `-2000` is a leap year (divisible by 400), and floats don't raise `TypeError` here since `%` accepts them — that behavior is now pinned by a test rather than asserted as an error.","ttft_ms":1811,"type":"result","duration_ms":176187,"uuid":"53256bca-b308-4821-b78a-43e935debe6d","ttft_stream_ms":515,"time_to_request_ms":75,"first_content_frame_ms":837,"queued_turn_count":0,"result_index":0}
+
+[stderr]
+
+
+=== STDERR ===
+

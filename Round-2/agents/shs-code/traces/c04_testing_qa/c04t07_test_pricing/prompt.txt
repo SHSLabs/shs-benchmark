@@ -1,0 +1,1 @@
+Write a pytest test file test_pricing.py covering every public function/class in pricing.py (with_tax, discount), including edge cases. Tests must pass against the given pricing.py. Do not modify pricing.py.

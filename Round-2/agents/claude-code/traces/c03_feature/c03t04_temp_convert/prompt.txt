@@ -1,0 +1,5 @@
+File temp.py currently provides: c_to_f(c) exists.
+
+Extend it: Add f_to_c(f) and c_to_k(c) (Kelvin = c+273.15), each rounded to 2 decimals.
+
+Keep existing behavior working. Edit temp.py in place.

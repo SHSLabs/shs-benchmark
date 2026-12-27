@@ -1,0 +1,7 @@
+Create solution.py in the current directory implementing exactly:
+
+dedupe(lst)
+
+Return list with duplicates removed keeping first occurrence order. Elements may be unhashable (lists/dicts).
+
+Only solution.py is needed. Make sure it imports cleanly with no side effects.

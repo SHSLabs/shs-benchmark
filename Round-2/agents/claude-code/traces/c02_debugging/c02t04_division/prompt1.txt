@@ -1,0 +1,5 @@
+The file buggy.py has a bug. Fix it in place so this spec holds:
+
+average(nums) returns float average; empty list returns 0.0 (must not raise).
+
+Keep the same function name and signature.

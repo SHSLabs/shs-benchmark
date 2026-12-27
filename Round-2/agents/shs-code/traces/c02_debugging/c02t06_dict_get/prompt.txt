@@ -1,0 +1,5 @@
+The file buggy.py has a bug. Fix it in place so this spec holds:
+
+get_age(person) returns person['age'] or 0 if missing/None person.
+
+Keep the same function name and signature.

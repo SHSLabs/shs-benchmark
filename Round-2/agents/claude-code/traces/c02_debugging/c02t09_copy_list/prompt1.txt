@@ -1,0 +1,5 @@
+The file buggy.py has a bug. Fix it in place so this spec holds:
+
+doubled(nums) returns a new list with each value doubled and must NOT modify the input list.
+
+Keep the same function name and signature.

@@ -1,0 +1,7 @@
+Create solution.py in the current directory implementing exactly:
+
+rle_encode(s)
+
+Run-length encode: 'aaabbc' -> 'a3b2c1'. Empty string -> ''. Digits in input are encoded like any char.
+
+Only solution.py is needed. Make sure it imports cleanly with no side effects.

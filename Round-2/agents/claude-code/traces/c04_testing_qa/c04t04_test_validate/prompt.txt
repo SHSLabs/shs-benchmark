@@ -1,0 +1,1 @@
+Write a pytest test file test_validate.py covering every public function/class in validate.py (is_email, is_adult), including edge cases. Tests must pass against the given validate.py. Do not modify validate.py.

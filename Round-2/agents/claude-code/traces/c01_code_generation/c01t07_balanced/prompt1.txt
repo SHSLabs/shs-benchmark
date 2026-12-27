@@ -1,0 +1,7 @@
+Create solution.py in the current directory implementing exactly:
+
+is_balanced(s)
+
+True if brackets ()[]{} in s are balanced and correctly nested; other characters ignored. Empty -> True.
+
+Only solution.py is needed. Make sure it imports cleanly with no side effects.

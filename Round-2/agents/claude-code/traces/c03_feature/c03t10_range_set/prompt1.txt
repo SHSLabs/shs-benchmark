@@ -1,0 +1,5 @@
+File rangeset.py currently provides: class RangeSet: add(lo,hi) inclusive ints, contains(x).
+
+Extend it: Add size() = number of distinct integers covered (overlaps counted once) and merge behavior must hold for overlapping/adjacent ranges.
+
+Keep existing behavior working. Edit rangeset.py in place.

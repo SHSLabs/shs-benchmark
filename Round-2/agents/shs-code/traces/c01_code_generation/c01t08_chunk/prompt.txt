@@ -1,0 +1,7 @@
+Create solution.py in the current directory implementing exactly:
+
+chunk(lst, size)
+
+Split list into sublists of length size (last may be shorter). size<1 raises ValueError. Empty list -> [].
+
+Only solution.py is needed. Make sure it imports cleanly with no side effects.

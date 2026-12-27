@@ -1,0 +1,1 @@
+Write a pytest test file test_listutil.py covering every public function/class in listutil.py (head, tail, total), including edge cases. Tests must pass against the given listutil.py. Do not modify listutil.py.

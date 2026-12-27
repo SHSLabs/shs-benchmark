@@ -1,0 +1,5 @@
+Build a small shop app in the current directory with three modules:
+1) models.py: class Item(name, price, qty=1) with subtotal() = round(price*qty,2).
+2) cart.py: TAX_RATE = 3/100; class Cart with add(name,price,qty=1), subtotal(), total() = round(subtotal*(1+TAX_RATE),2), count() = total quantity.
+3) report.py: receipt(cart) returns lines 'name xqty = subtotal' (2 decimals) per item plus final line 'TOTAL <total 2 decimals>'.
+All modules must import cleanly.

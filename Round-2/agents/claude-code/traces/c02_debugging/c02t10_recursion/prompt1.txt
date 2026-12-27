@@ -1,0 +1,5 @@
+The file buggy.py has a bug. Fix it in place so this spec holds:
+
+factorial(n) for n>=0; factorial(0)=1. Must work for n up to 50 without recursion errors or wrong base case.
+
+Keep the same function name and signature.

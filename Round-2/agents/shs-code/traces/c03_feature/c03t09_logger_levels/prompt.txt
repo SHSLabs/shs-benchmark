@@ -1,0 +1,5 @@
+File logger.py currently provides: class Logger: log(msg) appends to .messages.
+
+Extend it: Add level methods info/warn/error(msg) appending 'INFO: msg' etc. to messages, and filter(level) returning only messages of that level (exact prefix, case-insensitive arg).
+
+Keep existing behavior working. Edit logger.py in place.

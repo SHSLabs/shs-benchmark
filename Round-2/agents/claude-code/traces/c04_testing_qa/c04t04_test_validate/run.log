@@ -1,0 +1,24 @@
+agent: claude-code
+category: c04_testing_qa
+task: c04t04_test_validate
+started: 2026-12-27T04:20:50.289881
+model: qwen/qwen4-35b-a3b
+provider: nvidia-nim (https://integrate.api.nvidia.com/v1)
+version: 2.1.355
+session_id: a3bc9fc6-0f7d-4951-a9b8-aec655100047
+rc: 0
+duration_s: 102.0
+steps_cap: 30
+timeout_cap: 420
+attempts: 3
+provider_error_flag: False
+
+=== STDOUT ===
+--- TURN 1 rc=0 ---
+{"duration_api_ms":93883,"stop_reason":"end_turn","session_id":"a3bc9fc6-0f7d-4951-a9b8-aec655100047","total_cost_usd":0.27413339999999997,"usage":{"input_tokens":17456,"cache_creation_input_tokens":0,"cache_read_input_tokens":346368,"output_tokens":7857,"output_tokens_details":{"thinking_tokens":0},"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0},"inference_geo":"","iterations":[],"speed":"standard","fallback_credit":null},"modelUsage":{"claude-sonnet-4-5":{"inputTokens":17456,"outputTokens":7857,"cacheReadInputTokens":346368,"cacheCreationInputTokens":0,"webSearchRequests":0,"costUSD":0.27413339999999997,"contextWindow":200000,"maxOutputTokens":32000,"thinkingTokens":0,"cacheCreationEphemeral5mInputTokens":0,"cacheCreationEphemeral1hInputTokens":0,"canonicalModel":"claude-sonnet-4-5","provider":"firstParty","costBasis":"list"}},"permission_denials":[],"terminal_reason":"completed","fast_mode_state":"off","fast_mode_disabled_reason":"sdk_opt_in_required","subagent_stats":{"spawned":0,"requested":{"background":0,"foreground":0,"unset":0},"started_in_background":0,"max_depth":0,"spawned_by_subagents":0,"completed":0,"failed":0,"killed":{"parent":0,"user":0,"system":0},"refused":{"depth_limit":0,"concurrency_limit":0,"budget":0},"by_type":{}},"safety_stops":0,"is_error":false,"num_turns":15,"subtype":"success","api_error_status":null,"result":"Done. `test_validate.py` covers both public functions with 110 passing tests; `validate.py` is unmodified (still 95 bytes, original content).\n\n**Coverage**\n- `is_email` — valid addresses, strings with no dot after the final `@`, malformed-but-dotted domains, multiple `@` signs, `TypeError` on non-strings (including `bytes`, which is iterable but fails the `str` membership test), and a no-mutation check.\n- `is_adult` — the 17/18 boundary, negatives, floats, `Fraction`, `Decimal`, `bool` (a subclass of `int`, so `True == 1` is *not* an adult), and `TypeError` on unorderable input.\n\n**Two things worth flagging**, since they're the implementation's actual behavior rather than what the names suggest:\n- `is_email` only checks for a dot after the *last* `@`. So `'@b.com'`, `'a@b.'`, `'a@b.c m'`, and `'user@domain.com:8080'` all return `True`, while `'user@localhost'` returns `False`. I pinned these in a test named `test_accepts_malformed_but_dotted_domains` with a comment explaining why, so tightening the function later produces a visible test failure instead of a silent regression.\n- `is_adult` raises `TypeError` on `None`/strings rather than returning `False`.\n\nI verified the tests have teeth by mutation-testing against a scratch copy of the module: off-by-one `>18`, `is_adult` always-`True`, dropping the dot check, using `split('@')[0]` or `[-2]`, and returning non-bools were each caught (4–48 failures). One note on process — my first draft failed 20 tests because I'd guessed at several cases instead of probing them; I re-derived every case from the real implementation before finalizing.","ttft_ms":2881,"type":"result","duration_ms":100918,"uuid":"211940ef-40fc-44c2-8de3-65cf537f6e8e","ttft_stream_ms":1681,"time_to_request_ms":139,"first_content_frame_ms":1923,"queued_turn_count":0,"result_index":0}
+
+[stderr]
+
+
+=== STDERR ===
+

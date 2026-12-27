@@ -1,0 +1,5 @@
+File matrix.py currently provides: shape(m) exists in matrix.py.
+
+Extend it: Add transpose(m) for rectangular list-of-lists; empty matrix returns [].
+
+Keep existing behavior working. Edit matrix.py in place.

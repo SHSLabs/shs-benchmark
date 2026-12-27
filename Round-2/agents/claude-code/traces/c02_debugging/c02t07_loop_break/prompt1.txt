@@ -1,0 +1,5 @@
+The file buggy.py has a bug. Fix it in place so this spec holds:
+
+first_negative(nums) returns first negative value or None if none.
+
+Keep the same function name and signature.

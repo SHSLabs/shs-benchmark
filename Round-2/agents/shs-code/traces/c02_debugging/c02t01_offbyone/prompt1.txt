@@ -1,0 +1,5 @@
+The file buggy.py has a bug. Fix it in place so this spec holds:
+
+sum_range(n) should return sum of 1..n inclusive (sum_range(5)=15, sum_range(0)=0).
+
+Keep the same function name and signature.

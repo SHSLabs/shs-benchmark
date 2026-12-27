@@ -1,0 +1,5 @@
+File counter.py currently provides: class Counter: add(word), count(word).
+
+Extend it: Add most_common(n) returning list of (word,count) sorted by count desc, then word asc, top n.
+
+Keep existing behavior working. Edit counter.py in place.

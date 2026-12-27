@@ -1,0 +1,5 @@
+File cart.py currently provides: class Cart: add(price), total().
+
+Extend it: Add method apply_discount(percent) that reduces the total by percent (0-100) for subsequent total() calls; multiple discounts stack multiplicatively. Invalid percent raises ValueError.
+
+Keep existing behavior working. Edit cart.py in place.

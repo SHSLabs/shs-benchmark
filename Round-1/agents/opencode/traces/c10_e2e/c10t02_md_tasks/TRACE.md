@@ -1,0 +1,76 @@
+# c10t02_md_tasks — Markdown task manager
+
+**Agent:** [OpenCode 1.18.34](../../../README.md) · **Round:** [Round-1](../../../../../README.md) · **Category:** [c10_e2e](../README.md)
+
+## Result: ✅ **20/20**
+
+| Field | Value |
+|---|---|
+| Model | agnes-3.0-flash |
+| Duration | 76.2s |
+| Exit code | 0 |
+| Provider-error retry | False |
+| Started | 2026-10-04T13:46:44.417977 |
+
+## Checks
+
+| Check | Points | Passed |
+|---|---:|---|
+| CLI entry exists | 4/4 | ✅ |
+| ↳ /home/z/my-project/bench_ws/opencode/c10_e2e/c10t02_md_tasks/tasks_cli.py | | |
+| add works (with flags) | 3/3 | ✅ |
+| ↳ added task 1: First task (priority high)
+ | | |
+| list shows task + priority | 4/4 | ✅ |
+| ↳ id  status  priority  title
+--  ------  --------  ----------
+1   open    high      First task
+ | | |
+| done + list --all reflect state | 4/4 | ✅ |
+| ↳ id  status  priority  title
+--  ------  --------  ----------
+1   done    high      First task
+ | | |
+| markdown persistence (at least one .md in TASKS_DIR) | 4/4 | ✅ |
+| ↳ ['task_0001.md'] | | |
+| second add listed | 1/1 | ✅ |
+
+## Prompt
+
+```text
+End-to-end task: a markdown-backed task manager.
+
+Product requirement: tasks live as human-editable markdown files.
+
+Build:
+1. `tasks_cli.py`: `python tasks_cli.py <command> [args]`
+   - `add <title> [--priority low|med|high]` - creates one markdown file per
+     task in the tasks directory (path from TASKS_DIR env var, default ./tasks):
+     the file contains the title as heading, a status line (open/done), and
+     the priority
+   - `list [--all]` - prints open tasks (or all with --all) as a table with
+     id, status, priority, title
+   - `done <id>` - flips the status to done (updates the markdown file)
+   - `rm <id>` - deletes the task file
+2. IDs are stable small integers (1, 2, ...).
+3. README.md with usage.
+4. Self-test the full lifecycle before finishing. Verification runs the CLI
+   as a black box against TASKS_DIR.
+```
+
+## Evidence in this folder
+
+- [`prompt.txt`](prompt.txt)
+- [`prompt1.txt`](prompt1.txt)
+- [`result.json`](result.json)
+- [`run.log`](run.log)
+- [`verification.json`](verification.json)
+- `workspace/` — the agent's actual output files
+
+## Same task, other agents
+
+- [SHS-Code](../../../../shs-code/traces/c10_e2e/c10t02_md_tasks/TRACE.md) — 20/20
+- [OpenHands](../../../../openhands/traces/c10_e2e/c10t02_md_tasks/TRACE.md) — 20/20
+- [Hermes Agent](../../../../hermes/traces/c10_e2e/c10t02_md_tasks/TRACE.md) — 20/20
+
+Task definition: [c10t02_md_tasks/TASK.md](../../../../../tasks/c10_e2e/c10t02_md_tasks/TASK.md)

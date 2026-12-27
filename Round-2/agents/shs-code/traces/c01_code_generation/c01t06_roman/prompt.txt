@@ -1,0 +1,7 @@
+Create solution.py in the current directory implementing exactly:
+
+to_roman(n)
+
+Convert integer 1..3999 to Roman numeral string. Out of range raises ValueError.
+
+Only solution.py is needed. Make sure it imports cleanly with no side effects.

@@ -1,0 +1,20 @@
+agent: shs-code
+category: c01_code_generation
+task: c01t10_dedupe
+started: 2026-12-26T19:14:55.714314
+model: qwen/qwen4-35b-a3b
+provider: nvidia-nim (https://integrate.api.nvidia.com/v1)
+version: ?
+session_id: 
+rc: 124
+duration_s: 420
+steps_cap: 30
+timeout_cap: 420
+attempts: 3
+provider_error_flag: True
+
+=== STDOUT ===
+
+
+=== STDERR ===
+agent timeout after 420s

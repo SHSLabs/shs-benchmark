@@ -1,0 +1,6 @@
+Act as a small team with three roles and deliver all of it:
+1) PLAN.md listing the three roles (parser, analyzer, reporter) and their responsibilities.
+2) parser.py: parse(text) -> list of ints from comma/space separated text (empty -> []).
+3) analyzer.py: stats(nums) -> dict count/sum/max/min (max/min None when empty).
+4) reporter.py: format_stats(s) -> 'count=<c> sum=<s> max=<max> min=<min>'.
+5) main.py: run(text) wiring parse->stats->format_stats.

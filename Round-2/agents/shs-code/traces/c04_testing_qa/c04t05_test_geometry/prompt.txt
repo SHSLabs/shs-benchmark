@@ -1,0 +1,1 @@
+Write a pytest test file test_geo.py covering every public function/class in geo.py (circle_area, rect_area, square_perimeter), including edge cases. Tests must pass against the given geo.py. Do not modify geo.py.

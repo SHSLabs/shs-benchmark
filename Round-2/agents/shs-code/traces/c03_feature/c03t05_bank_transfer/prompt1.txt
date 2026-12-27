@@ -1,0 +1,5 @@
+File bank.py currently provides: class Account: deposit(a), balance().
+
+Extend it: Add withdraw(a) (raise ValueError if insufficient or a<=0) and transfer(other,a) moving money with same validation, atomic on failure.
+
+Keep existing behavior working. Edit bank.py in place.

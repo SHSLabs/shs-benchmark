@@ -1,0 +1,1 @@
+Refactor messy.py for readability (extract helper, comprehension, guard clauses) WITHOUT changing behavior of process(data). Keep function name process. Aim for <=12 non-empty lines.

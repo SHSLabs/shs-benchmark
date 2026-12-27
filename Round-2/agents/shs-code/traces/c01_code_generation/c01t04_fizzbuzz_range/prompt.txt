@@ -1,0 +1,7 @@
+Create solution.py in the current directory implementing exactly:
+
+fizzbuzz(n)
+
+Return list for 1..n: 'Fizz' if divisible by 3, 'Buzz' by 5, 'FizzBuzz' by both, else the number as string. n<1 returns [].
+
+Only solution.py is needed. Make sure it imports cleanly with no side effects.

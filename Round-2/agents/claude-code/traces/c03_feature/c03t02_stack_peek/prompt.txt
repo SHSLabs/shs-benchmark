@@ -1,0 +1,5 @@
+File stack.py currently provides: class Stack: push(x), pop(), is_empty().
+
+Extend it: Add peek() returning top item without removing (None if empty) and size() returning count.
+
+Keep existing behavior working. Edit stack.py in place.

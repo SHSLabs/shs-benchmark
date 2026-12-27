@@ -1,0 +1,1 @@
+This directory is a git repository. Create LICENSE containing 'MIT' and commit message 'Add license'. Leave the working tree clean (everything committed). Configure git user if needed.

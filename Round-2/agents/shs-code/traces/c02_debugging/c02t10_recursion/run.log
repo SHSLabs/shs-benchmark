@@ -1,0 +1,20 @@
+agent: shs-code
+category: c02_debugging
+task: c02t10_recursion
+started: 2026-12-26T21:50:23.460148
+model: qwen/qwen4-35b-a3b
+provider: nvidia-nim (https://integrate.api.nvidia.com/v1)
+version: ?
+session_id: 
+rc: 124
+duration_s: 420
+steps_cap: 30
+timeout_cap: 420
+attempts: 3
+provider_error_flag: True
+
+=== STDOUT ===
+
+
+=== STDERR ===
+agent timeout after 420s

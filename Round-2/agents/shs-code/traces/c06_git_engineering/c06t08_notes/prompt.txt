@@ -1,0 +1,1 @@
+This directory is a git repository. Create notes.md containing 'todo: ship it' and commit message 'Add notes'. Leave the working tree clean (everything committed). Configure git user if needed.

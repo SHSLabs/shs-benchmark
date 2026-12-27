@@ -1,0 +1,7 @@
+Create solution.py in the current directory implementing exactly:
+
+median(nums)
+
+Return the median of a list of numbers as float. Even length: average of the two middle values. Empty list raises ValueError.
+
+Only solution.py is needed. Make sure it imports cleanly with no side effects.

@@ -1,0 +1,5 @@
+File todo.py currently provides: class Todo: add(title), items() returns list of titles.
+
+Extend it: Track done state: add(title) starts not done; complete(title) marks first matching not-done item done (return True, else False); pending() returns titles not done in order.
+
+Keep existing behavior working. Edit todo.py in place.

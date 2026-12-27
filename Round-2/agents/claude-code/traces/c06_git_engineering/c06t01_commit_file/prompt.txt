@@ -1,0 +1,1 @@
+This directory is a git repository. Create file hello.txt containing exactly 'hello shs\n' and commit it with message 'Add hello'. Leave the working tree clean (everything committed). Configure git user if needed.

@@ -1,0 +1,37 @@
+agent: shs-code
+category: c04_testing_qa
+task: c04t09_test_convert
+started: 2026-12-27T01:47:39.819077
+model: qwen/qwen4-35b-a3b
+provider: nvidia-nim (https://integrate.api.nvidia.com/v1)
+version: 4.4.1
+session_id: bench-c04t09_test_convert
+rc: 0
+duration_s: 66.4
+steps_cap: 30
+timeout_cap: 420
+attempts: 1
+provider_error_flag: False
+
+=== STDOUT ===
+--- TURN 1 rc=0 ---
+⚙ SYSTEM: Session bench-c04t09_test_convert not found — starting a new session.
+🤖 ASSISTANT
+Task complete. test_convert.py is in place with 26 passing tests covering both  
+public functions in convert.py:                                                 
+
+ • km_to_miles and kg_to_lb each tested for: known values (1, 10, marathon      
+   distance), zero, negatives, fractional inputs, large values (1e6), the       
+   3-decimal rounding invariant, cross-checks against the reference formula, and
+   return types.                                                                
+ • Plus cross-function sanity checks and parametrized NaN/inf edge-case guards. 
+
+Verification: python3 -m pytest test_convert.py -q → 26 passed. convert.py was  
+not modified.                                                                   
+⚙ SYSTEM: session: 5d1dfe2b-6ac
+
+[stderr]
+
+
+=== STDERR ===
+

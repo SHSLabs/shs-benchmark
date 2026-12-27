@@ -1,0 +1,5 @@
+The file buggy.py has a bug. Fix it in place so this spec holds:
+
+top3(nums) returns the 3 largest values in descending order (fewer if list shorter).
+
+Keep the same function name and signature.

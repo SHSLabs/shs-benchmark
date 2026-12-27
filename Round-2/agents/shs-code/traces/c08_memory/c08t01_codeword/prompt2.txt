@@ -1,0 +1,1 @@
+Now create the file status.txt in the current directory containing exactly the codeword I told you in the previous message, followed by a newline. Nothing else in the file.

@@ -1,0 +1,1 @@
+This directory is a git repository. Create .gitignore containing '__pycache__/' line and commit message 'Add gitignore'. Leave the working tree clean (everything committed). Configure git user if needed.
