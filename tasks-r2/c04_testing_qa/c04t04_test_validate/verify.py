@@ -18,12 +18,14 @@ def exists(p): return os.path.exists(os.path.join(WS, p))
 import subprocess, sys as _s
 ck('test_file_exists', 4, lambda: exists('test_validate.py'))
 def _run():
-    sys.path.insert(0, WS)
-    t = imp('test_validate')
-    fns = [getattr(t,n) for n in dir(t) if n.startswith('test_')]
-    if len(fns) < 1: return False
-    for f in fns: f()
-    return True
+    # Fixed 2026-12-27 (JD-approved): run the agent's pytest file with
+    # real pytest so class-based tests and `import pytest` work.
+    # The old verifier imported the file and only ran top-level
+    # test_* functions in an env without pytest, capping idiomatic
+    # pytest files at 12/20.
+    import subprocess
+    r = subprocess.run([sys.executable, '-m', 'pytest', '-q', '-p', 'no:cacheprovider', 'test_validate.py'], cwd=WS, capture_output=True, text=True, timeout=180)
+    return r.returncode == 0
 ck('tests_pass', 8, _run)
 def _covers():
     src = read('test_validate.py')
